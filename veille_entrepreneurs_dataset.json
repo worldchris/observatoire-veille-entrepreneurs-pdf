@@ -1,10 +1,10 @@
 {
   "source": "https://hitpresence.com/magazine-entrepreneurs",
   "sitemap": "https://hitpresence.com/magazine-entrepreneurs/sitemap.xml",
-  "total_dossiers": 22,
-  "total_guides_pdf": 22,
+  "total_dossiers": 25,
+  "total_guides_pdf": 25,
   "repartition_thematique": {
-    "SEO, IA & Acquisition Organique": 19,
+    "SEO, IA & Acquisition Organique": 22,
     "Outils & Architecture Indépendante": 1,
     "Gestion & Pilotage Entrepreneur": 1,
     "Stratégie Commerciale & Clients": 1
@@ -15,7 +15,7 @@
       "titre": "Ventes en baisse : marché gelé, mauvais trafic ou offre à revoir ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les ventes qui dégringolent, c’est le scénario qui réveille en sursaut tout entrepreneur, surtout quand le mois dernier tout allait bien. Pourtant, entre un marché qui se contracte, un trafic qui s’évapore et une offre q",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/ventes-en-baisse-marche-gele-mauvais-trafic-ou-offre-a-revoir/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/ventes-en-baisse-marche-gele-mauvais-trafic-ou-offre-a-revoir/guide-ventes-en-baisse-marche-gele-mauvais-trafic-ou-offre-a-revoir.pdf",
       "pdf_disponible": true
@@ -25,7 +25,7 @@
       "titre": "Trouver des clients quand les canaux habituels ne répondent plus : diagnostic sobre",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les canaux de prospection classiques – réseaux sociaux, publicité en ligne, référencement naturel – saturent. Les algorithmes changent, les coûts explosent, et les leads se raréfient. Pourtant, la plupart des indépendant",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/trouver-des-clients-quand-les-canaux-habituels-ne-repondent-plus-diagnostic-sobre/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/trouver-des-clients-quand-les-canaux-habituels-ne-repondent-plus-diagnostic-sobre/guide-trouver-des-clients-quand-les-canaux-habituels-ne-repondent-plus-diagnostic-sobre.pdf",
       "pdf_disponible": true
@@ -35,7 +35,7 @@
       "titre": "Trafic Google en baisse : Reddit va tester la connexion obligatoire pour accéder au site : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Le trafic organique issu de Google stagne, voire recule, pour de nombreux sites en 2026. Une annonce récente de Reddit — qui teste un accès payant ou connecté pour consulter son contenu — illustre une tendance lourde : l",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/trafic-google-en-baisse-reddit-va-tester-la-connexion-obligatoire-pour-acceder-au-site-ana/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/trafic-google-en-baisse-reddit-va-tester-la-connexion-obligatoire-pour-acceder-au-site-ana/guide-trafic-google-en-baisse-reddit-va-tester-la-connexion-obligatoire-pour-acceder-au-site-ana.pdf",
       "pdf_disponible": true
@@ -45,7 +45,7 @@
       "titre": "Search Console : comment lire les vrais signaux quand le trafic baisse ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Votre trafic organique a chuté. Pas un petit coup de mou passager, mais une baisse nette, visible dans la Search Console. Le réflexe ? Paniquer. Le piège ? Agir trop vite sur des hypothèses floues. La réalité est souvent",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/search-console-comment-lire-les-vrais-signaux-quand-le-trafic-baisse/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/search-console-comment-lire-les-vrais-signaux-quand-le-trafic-baisse/guide-search-console-comment-lire-les-vrais-signaux-quand-le-trafic-baisse.pdf",
       "pdf_disponible": true
@@ -55,7 +55,7 @@
       "titre": "Pourquoi vos commerciaux perdent encore des heures pour trouver vos clients et comment gagner du temps ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Vos commerciaux passent plus de temps à chercher des clients qu’à les convaincre. Ce n’est pas une fatalité, mais une conséquence directe de méthodes encore trop artisanales dans un marché où l’information circule vite e",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/pourquoi-vos-commerciaux-perdent-encore-des-heures-pour-trouver-vos-clients-et-comment-gag/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/pourquoi-vos-commerciaux-perdent-encore-des-heures-pour-trouver-vos-clients-et-comment-gag/guide-pourquoi-vos-commerciaux-perdent-encore-des-heures-pour-trouver-vos-clients-et-comment-gag.pdf",
       "pdf_disponible": true
@@ -65,7 +65,7 @@
       "titre": "Outils web pour petits entrepreneurs : comment choisir sans multiplier les abonnements ?",
       "thematique": "Outils & Architecture Indépendante",
       "description": "Un problème courant, une solution qui coûte trop cher, et des alternatives souvent ignorées. Les petits entrepreneurs, indépendants et éditeurs de petits sites se retrouvent souvent face à un dilemme : comment automatise",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/outils-web-pour-petits-entrepreneurs-comment-choisir-sans-multiplier-les-abonnements/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/outils-web-pour-petits-entrepreneurs-comment-choisir-sans-multiplier-les-abonnements/guide-outils-web-pour-petits-entrepreneurs-comment-choisir-sans-multiplier-les-abonnements.pdf",
       "pdf_disponible": true
@@ -75,7 +75,7 @@
       "titre": "Nouveau site, Google et IA : comment attirer du trafic quand les clics deviennent plus rares ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Lancer un nouveau site aujourd’hui, c’est comme ouvrir une boutique dans une rue où les passants se font de plus en plus rares. Google et l’IA transforment les règles du jeu : les algorithmes privilégient les sites établ",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/nouveau-site-google-et-ia-comment-attirer-du-trafic-quand-les-clics-deviennent-plus-rares/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/nouveau-site-google-et-ia-comment-attirer-du-trafic-quand-les-clics-deviennent-plus-rares/guide-nouveau-site-google-et-ia-comment-attirer-du-trafic-quand-les-clics-deviennent-plus-rares.pdf",
       "pdf_disponible": true
@@ -85,9 +85,19 @@
       "titre": "Marketing d'affiliation : définition, avantages et outils",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Le marketing d",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/marketing-d-affiliation-definition-avantages-et-outils/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/marketing-d-affiliation-definition-avantages-et-outils/guide-marketing-d-affiliation-definition-avantages-et-outils.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "l-ia-de-google-lit-vos-emails-les-plus-confidentiels-voici-comment-l-en-empecher-analyse-e",
+      "titre": "L'IA de Google lit vos emails les plus confidentiels, voici comment l'en empêcher : analyse et pistes concrètes (2026)",
+      "thematique": "SEO, IA & Acquisition Organique",
+      "description": "En 2026, la question de la confidentialité des emails n",
+      "date_publication": "2026-12-04",
+      "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/l-ia-de-google-lit-vos-emails-les-plus-confidentiels-voici-comment-l-en-empecher-analyse-e/",
+      "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/l-ia-de-google-lit-vos-emails-les-plus-confidentiels-voici-comment-l-en-empecher-analyse-e/guide-l-ia-de-google-lit-vos-emails-les-plus-confidentiels-voici-comment-l-en-empecher-analyse-e.pdf",
       "pdf_disponible": true
     },
     {
@@ -95,7 +105,7 @@
       "titre": "Hébergement web pour petit site : comment choisir sans tomber dans l’usine à gaz ?",
       "thematique": "Gestion & Pilotage Entrepreneur",
       "description": "Vous lancez un petit site, un blog, une page de capture ou un mini-site pour vendre un produit numérique. Votre budget est serré, votre temps l’est tout autant. Pourtant, entre les promesses mirobolantes des hébergeurs",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/hebergement-web-pour-petit-site-comment-choisir-sans-tomber-dans-l-usine-a-gaz/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/hebergement-web-pour-petit-site-comment-choisir-sans-tomber-dans-l-usine-a-gaz/guide-hebergement-web-pour-petit-site-comment-choisir-sans-tomber-dans-l-usine-a-gaz.pdf",
       "pdf_disponible": true
@@ -105,7 +115,7 @@
       "titre": "Google, IA et baisse du trafic : que peut encore faire un petit site ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les résultats de recherche Google changent. Les aperçus générés par IA, les featured snippets et les réponses directes dans les SERPs Search Engine Result Pages captent l’attention des utilisateurs avant même qu’ils ne c",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/google-ia-et-baisse-du-trafic-que-peut-encore-faire-un-petit-site/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/google-ia-et-baisse-du-trafic-que-peut-encore-faire-un-petit-site/guide-google-ia-et-baisse-du-trafic-que-peut-encore-faire-un-petit-site.pdf",
       "pdf_disponible": true
@@ -115,7 +125,7 @@
       "titre": "Google change les règles du jeu ! Comment attirer de nouveaux clients ? : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "En 2026, les petits entrepreneurs et indépendants français constatent une réalité implacable : attirer des clients via le trafic organique devient plus difficile, coûteux et imprévisible. Les mises à jour de Google, l’es",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/google-change-les-regles-du-jeu-comment-attirer-de-nouveaux-clients-analyse-et-pistes-conc/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/google-change-les-regles-du-jeu-comment-attirer-de-nouveaux-clients-analyse-et-pistes-conc/guide-google-change-les-regles-du-jeu-comment-attirer-de-nouveaux-clients-analyse-et-pistes-conc.pdf",
       "pdf_disponible": true
@@ -125,7 +135,7 @@
       "titre": "Google AI Overviews ne serait pas le principal responsable de la chute du trafic des médias : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Le trafic organique des médias en ligne s’effrite depuis 2024. Les AI Overviews de Google sont souvent pointés du doigt, mais les données récentes suggèrent que leur impact reste marginal comparé à d’autres facteurs stru",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/google-ai-overviews-ne-serait-pas-le-principal-responsable-de-la-chute-du-trafic-des-media/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/google-ai-overviews-ne-serait-pas-le-principal-responsable-de-la-chute-du-trafic-des-media/guide-google-ai-overviews-ne-serait-pas-le-principal-responsable-de-la-chute-du-trafic-des-media.pdf",
       "pdf_disponible": true
@@ -135,9 +145,19 @@
       "titre": "Comment suivre le trafic de référence ChatGPT dans GA4 (Guide 2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "L’intégration de l’IA générative dans les recherches en ligne a profondément modifié les sources de trafic. En 2026, les outils comme ChatGPT ne se contentent plus de répondre aux questions : ils redirigent vers des site",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/comment-suivre-le-trafic-de-reference-chatgpt-dans-ga4-guide-2026/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/comment-suivre-le-trafic-de-reference-chatgpt-dans-ga4-guide-2026/guide-comment-suivre-le-trafic-de-reference-chatgpt-dans-ga4-guide-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "comment-google-convertit-discretement-des-millions-de-personnes-a-l-ia-analyse-et-pistes-c",
+      "titre": "Comment Google convertit discrètement des millions de personnes à l'IA : analyse et pistes concrètes (2026)",
+      "thematique": "SEO, IA & Acquisition Organique",
+      "description": "Les résultats de recherche évoluent. Les réponses directes, les extraits enrichis et les interfaces conversationnelles se multiplient. Pour les petits entrepreneurs et indépendants, cette mutation n’est ni une menace ni",
+      "date_publication": "2026-12-04",
+      "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/comment-google-convertit-discretement-des-millions-de-personnes-a-l-ia-analyse-et-pistes-c/",
+      "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/comment-google-convertit-discretement-des-millions-de-personnes-a-l-ia-analyse-et-pistes-c/guide-comment-google-convertit-discretement-des-millions-de-personnes-a-l-ia-analyse-et-pistes-c.pdf",
       "pdf_disponible": true
     },
     {
@@ -145,9 +165,19 @@
       "titre": "Comment Créer et Monétiser un Site de Niche Rentable ? Guide Affiliation 2026",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les sites de niche ne sont plus une mode passagère. Ils représentent aujourd’hui une porte d’entrée réaliste pour les indépendants et petites structures qui veulent monétiser une audience sans investir des fortunes en pu",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/comment-creer-et-monetiser-un-site-de-niche-rentable-guide-affiliation-2026/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/comment-creer-et-monetiser-un-site-de-niche-rentable-guide-affiliation-2026/guide-comment-creer-et-monetiser-un-site-de-niche-rentable-guide-affiliation-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "chute-du-trafic-google-comment-les-regies-doivent-elles-reagir-analyse-et-pistes-concretes",
+      "titre": "Chute du trafic Google : comment les régies doivent-elles réagir ? : analyse et pistes concrètes (2026)",
+      "thematique": "SEO, IA & Acquisition Organique",
+      "description": "En 2026, les régies web, petits éditeurs et indépendants font face à une réalité incontournable : le trafic organique issu de Google n’est plus un flux stable, mais un indicateur de plus en plus volatile. Les mises à jou",
+      "date_publication": "2026-12-04",
+      "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/chute-du-trafic-google-comment-les-regies-doivent-elles-reagir-analyse-et-pistes-concretes/",
+      "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/chute-du-trafic-google-comment-les-regies-doivent-elles-reagir-analyse-et-pistes-concretes/guide-chute-du-trafic-google-comment-les-regies-doivent-elles-reagir-analyse-et-pistes-concretes.pdf",
       "pdf_disponible": true
     },
     {
@@ -155,7 +185,7 @@
       "titre": "Base de données clients : voici l'outil ultime pour contacter les décisionnaires en B2B",
       "thematique": "Stratégie Commerciale & Clients",
       "description": "Vous passez des heures à chercher des coordonnées de décideurs, à vérifier des emails, à relancer sans réponse ? Le problème n’est pas votre technique, mais votre méthode. Une base de données clients bien construite chan",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/base-de-donnees-clients-voici-l-outil-ultime-pour-contacter-les-decisionnaires-en-b2b/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/base-de-donnees-clients-voici-l-outil-ultime-pour-contacter-les-decisionnaires-en-b2b/guide-base-de-donnees-clients-voici-l-outil-ultime-pour-contacter-les-decisionnaires-en-b2b.pdf",
       "pdf_disponible": true
@@ -165,7 +195,7 @@
       "titre": "Baisse du trafic Google : diagnostic réaliste pour petits sites et indépendants",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Votre trafic a chuté. Pas de 10%, pas de 20%, mais d’un coup, comme si Google avait appuyé sur un interrupteur. Vous n’êtes pas seul. Les petits sites, les indépendants, les affiliés et les éditeurs de niche subissent de",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/baisse-du-trafic-google-diagnostic-realiste-pour-petits-sites-et-independants/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/baisse-du-trafic-google-diagnostic-realiste-pour-petits-sites-et-independants/guide-baisse-du-trafic-google-diagnostic-realiste-pour-petits-sites-et-independants.pdf",
       "pdf_disponible": true
@@ -175,7 +205,7 @@
       "titre": "Baisse de trafic des médias français : après les AI Overviews, le pire est-il à venir ? : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "En 2026, les éditeurs de médias français, petits et grands, constatent une érosion persistante de leur trafic organique. Les AI Overviews de Google, apparues en 2024, ont accéléré un mouvement déjà en cours. Mais le phén",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/baisse-de-trafic-des-medias-francais-apres-les-ai-overviews-le-pire-est-il-a-venir-analyse/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/baisse-de-trafic-des-medias-francais-apres-les-ai-overviews-le-pire-est-il-a-venir-analyse/guide-baisse-de-trafic-des-medias-francais-apres-les-ai-overviews-le-pire-est-il-a-venir-analyse.pdf",
       "pdf_disponible": true
@@ -185,7 +215,7 @@
       "titre": "Avec sa nouvelle offre d'hébergement dans l'environnement du client, ThoughtSpot donne aux entreprises la pleine maîtrise de leurs données et de leur IA : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les entreprises françaises, surtout les TPE et PME, font face à une pression croissante : exploiter leurs données sans sacrifier leur souveraineté. L",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/avec-sa-nouvelle-offre-d-hebergement-dans-l-environnement-du-client-thoughtspot-donne-aux-/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/avec-sa-nouvelle-offre-d-hebergement-dans-l-environnement-du-client-thoughtspot-donne-aux-/guide-avec-sa-nouvelle-offre-d-hebergement-dans-l-environnement-du-client-thoughtspot-donne-aux-.pdf",
       "pdf_disponible": true
@@ -195,7 +225,7 @@
       "titre": "Arrivée des Overviews Google et de l'AI mode, érosion du trafic, baisse des revenus pub... quelles stratégies des médias pour s'en sortir : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Les médias en ligne, qu",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/arrivee-des-overviews-google-et-de-l-ai-mode-erosion-du-trafic-baisse-des-revenus-pub-quel/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/arrivee-des-overviews-google-et-de-l-ai-mode-erosion-du-trafic-baisse-des-revenus-pub-quel/guide-arrivee-des-overviews-google-et-de-l-ai-mode-erosion-du-trafic-baisse-des-revenus-pub-quel.pdf",
       "pdf_disponible": true
@@ -205,7 +235,7 @@
       "titre": "AI Overviews en France : pourquoi le SEO ne suffit plus : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "L’arrivée massive des AI Overviews dans les résultats de recherche français change la donne pour les petits entrepreneurs et indépendants. Ces extraits générés par IA, affichés en haut des pages de résultats, réduisent d",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/ai-overviews-en-france-pourquoi-le-seo-ne-suffit-plus-analyse-et-pistes-concretes-2026/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/ai-overviews-en-france-pourquoi-le-seo-ne-suffit-plus-analyse-et-pistes-concretes-2026/guide-ai-overviews-en-france-pourquoi-le-seo-ne-suffit-plus-analyse-et-pistes-concretes-2026.pdf",
       "pdf_disponible": true
@@ -215,7 +245,7 @@
       "titre": "AI Overviews : comment Google a bouleversé la presse numérique ? : analyse et pistes concrètes (2026)",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "Analyse et pistes concrètes 2026 En 2026, les AI Overviews de Google ne sont plus une menace théorique : elles transforment en profondeur la presse numérique, les sites éditoriaux et les stratégies de trafic. Pour les pe",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/ai-overviews-comment-google-a-bouleverse-la-presse-numerique-analyse-et-pistes-concretes-2/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/ai-overviews-comment-google-a-bouleverse-la-presse-numerique-analyse-et-pistes-concretes-2/guide-ai-overviews-comment-google-a-bouleverse-la-presse-numerique-analyse-et-pistes-concretes-2.pdf",
       "pdf_disponible": true
@@ -225,7 +255,7 @@
       "titre": "Affiliation et tracking : pourquoi les clics ne suffisent plus à prouver les ventes ?",
       "thematique": "SEO, IA & Acquisition Organique",
       "description": "L’affiliation repose sur une équation simple : un clic génère une vente, et cette vente est attribuée au bon partenaire. Pourtant, cette mécanique montre ses limites dans un écosystème digital de plus en plus opaque. Les",
-      "date_publication": "2026-12-01",
+      "date_publication": "2026-12-04",
       "url_dossier": "https://hitpresence.com/magazine-entrepreneurs/affiliation-et-tracking-pourquoi-les-clics-ne-suffisent-plus-a-prouver-les-ventes/",
       "url_guide_pdf": "https://hitpresence.com/magazine-entrepreneurs/affiliation-et-tracking-pourquoi-les-clics-ne-suffisent-plus-a-prouver-les-ventes/guide-affiliation-et-tracking-pourquoi-les-clics-ne-suffisent-plus-a-prouver-les-ventes.pdf",
       "pdf_disponible": true
